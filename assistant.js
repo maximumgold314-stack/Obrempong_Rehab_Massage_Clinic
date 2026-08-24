@@ -26,7 +26,7 @@
     {
       id: 'services',
       keywords: ['treatment', 'treatments', 'service', 'services', 'massage type', 'therapy', 'therapies', 'menu', 'what do you offer', 'what do you do'],
-      reply: `We offer 8 treatment types: cupping, hot stone, stretching, vibration, Bonwire massage, Swedish massage, deep tissue and stroke rehab massage. See the full <a href="${PAGES.home}#services">treatment menu</a>.`,
+      reply: `We offer 8 treatment types: cupping, hot stone, stretching, vibration, traditional rehab massage, Swedish massage, deep tissue and stroke rehab massage. See the full <a href="${PAGES.home}#services">treatment menu</a>.`,
     },
     {
       id: 'cupping',
@@ -55,8 +55,8 @@
     },
     {
       id: 'bonwire',
-      keywords: ['bonwire'],
-      reply: `Bonwire massage is our signature technique, named for the tradition it draws from, and it's worth explaining what makes it different from imported styles.<br><br><strong>Why it works:</strong> it blends rhythmic, full-body kneading with rocking and stretching movements passed down through Ghanaian bodywork tradition. The rhythmic component matters physiologically — a steady, predictable rhythm helps entrain your nervous system into a relaxed state faster than irregular pressure would, while the broader, full-body strokes encourage circulation and lymphatic drainage across large muscle groups rather than isolating one small area.<br><br><strong>What a session feels like:</strong> expect long, connected movements that flow from one region of the body to the next rather than stopping and starting, often combined with gentle joint mobilisation and stretching woven directly into the massage strokes.<br><br><strong>To get the most from it:</strong> come well hydrated, wear comfortable clothing you can move in, and try to breathe slowly and evenly throughout — the rhythm of the massage and the rhythm of your breath working together is really the heart of this technique. <a href="${PAGES.booking}">Book a Bonwire massage session</a> to experience it for yourself.`,
+      keywords: ['traditional rehab massage', 'bonwire', 'bonwire massage'],
+      reply: `Traditional rehab massage is a restorative, movement-focused treatment that blends rhythm, structural release, and guided recovery work to help the body regain comfort and function.<br><br><strong>Why it works:</strong> it combines full-body kneading, rhythmic movement, and assisted stretching to encourage circulation, improve mobility, and reduce tension across larger muscle groups. The steady, predictable rhythm helps the nervous system settle into a more relaxed state, while the longer, connected strokes support lymphatic drainage and reduced muscular guarding.<br><br><strong>What a session feels like:</strong> expect flowing movements that travel across the body rather than stopping and starting, often with gentle mobilisation and stretching woven directly into the treatment to improve range of motion and ease stiffness.<br><br><strong>To get the most from it:</strong> come hydrated, wear comfortable clothing you can move in, and breathe steadily during the session — the rhythm of the massage and the rhythm of your breath work together to deepen the release. <a href="${PAGES.booking}">Book a Traditional Rehab Massage session</a> to experience it for yourself.`,
     },
     {
       id: 'muscleknots',
